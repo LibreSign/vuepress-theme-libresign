@@ -1,11 +1,6 @@
-<template>
-  <p class="demo">
-    {{ msg }}
-  </p>
-</template>
-
 <script>
 export default {
+  name: "DemoComponent",
   data() {
     return {
       msg: "Hello this is <demo-component>",
@@ -13,3 +8,9 @@ export default {
   },
 };
 </script>
+
+<template>
+  <p class="demo">
+    {{ msg }}
+  </p>
+</template>
