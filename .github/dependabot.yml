@@ -8,3 +8,7 @@ updates:
     groups:
       all-dependencies:
         patterns: ["*"]
+    ignore:
+      # eslint-config-vuepress 7 uses rules that do not run on ESLint 10.
+      - dependency-name: eslint
+        versions: [">=10"]
