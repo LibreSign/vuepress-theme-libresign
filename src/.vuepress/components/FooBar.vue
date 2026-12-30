@@ -3,7 +3,7 @@ export default {
   name: "FooBar",
   data() {
     return {
-      msg: "Hello this is <Foo-Bar>",
+      msg: "Hello this is <FooBar>",
     };
   },
 };
